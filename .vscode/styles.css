@@ -1,0 +1,354 @@
+/* Fonte geral */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f9f9f9;
+    color: #333;
+}
+
+/* Header */
+.header {
+    background: #2d2f3a;
+    padding: 15px 0;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.logo-icon {
+    width: 32px;
+    height: 32px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffdd57;
+}
+
+
+.hero p {
+    display: none;
+}
+
+/* Hero */
+
+   .hero {
+    position: relative;
+    background: url('img_barco2.jpeg') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed; /* mantém o parallax */
+    color: #fff;
+    text-align: center;
+    padding: 160px 20px;
+    overflow: hidden; /* importante para o efeito parallax */
+}
+
+.hero img {
+    width: 90%;
+    height: auto;
+    max-width: 1200px;
+    object-fit: contain; /* alterado de 'cover' para 'contain' para evitar zoom */
+    display: block;
+    margin: 0 auto;
+    transform: translateY(var(--scroll, 0px));
+    transition: transform 0.1s linear;
+}
+
+
+
+.hero-title {
+    display: none; /* esconde o título "Calculando Desafios Matemáticos" */
+}
+
+.hero-description {
+    font-size: 20px;
+    margin-bottom: 80px; /* aumenta o espaço abaixo da frase */
+}
+
+.hero-actions {
+    margin-top: 80px; /* joga os botões mais pra baixo */
+}
+
+.cta-button, 
+.secondary-button {
+    padding: 14px 32px;
+    font-size: 18px;
+    border-radius: 20px;
+    margin: 0 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+/* Botão principal */
+.cta-button {
+    background: #ffdd57;  /* amarelo destaque */
+    color: #2d2f3a;
+}
+
+.cta-button:hover {
+    background: #ffc107;  /* amarelo mais forte no hover */
+}
+
+/* Botão secundário */
+.secondary-button {
+    background: #00c6ff; /* azul destaque */
+    color: white;
+}
+
+.secondary-button:hover {
+    background: #0094cc; /* azul mais escuro no hover */
+}
+
+
+
+/* Sections */
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 28px;
+}
+
+/* About */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.feature {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Challenges */
+.challenges-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.challenge-card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.challenge-card:hover {
+    transform: translateY(-5px);
+}
+
+.challenge-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.challenge-btn {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    background: #00c6ff;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.challenge-btn:hover {
+    background: #0094cc;
+}
+
+/* Team */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.team-member img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Footer */
+.footer {
+    background: #2d2f3a;
+    color: white;
+    padding: 40px 20px;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Modal */
+.modal {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal.hidden {
+    display: none;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 400px;
+    text-align: center;
+}
+
+.close-btn {
+    float: right;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        background: #2d2f3a;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .mobile-menu-toggle {
+        background: none;
+        border: none;
+        color: white;
+        cursor: pointer;
+        display: block;
+    }
+}
+/* About estilizado */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+    align-items: center;
+}
+
+.about-text {
+    text-align: center;
+}
+
+.about-image {
+    width: 500px;  /* tamanho da imagem acima do texto */
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.about-features .feature {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+    transition: transform 0.2s;
+}
+
+.about-features .feature:hover {
+    transform: translateY(-5px);
+}
+

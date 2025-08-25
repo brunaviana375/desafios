@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculando Desafios - Jogo de Matemática</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Jogo educativo de matemática com desafios interativos para todas as idades.">
+    <meta name="keywords" content="matemática, jogo educativo, desafios matemáticos, aprendizado">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <a href="#home" class="logo">
+                   <img src="img_barco.jpeg" alt="Logo Calculando Desafios" class="logo-icon">
+
+                    <span class="logo-text">Calculando Desafios</span>
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Menu mobile">
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#challenges" class="nav-link">Desafios</a></li>
+                    <li><a href="#team" class="nav-link">Equipe</a></li>
+                    <li><a href="#contact" class="nav-link">Contato</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Calculando Desafios</span>
+                    <span>Matemáticos</span>
+                </h1>
+                <p class="hero-description">
+                    Transforme problemas matemáticos em aventuras divertidas e educativas. 
+                    Perfeito para estudantes de todas as idades!
+                </p>
+                <div class="hero-actions">
+                    <button class="cta-button" onclick="startChallenge()">Começar Desafio</button>
+                    <button class="secondary-button" onclick="window.location.href='https://brunaviana375.github.io/calculando-desafios-'"> ver demo 
+</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+    <div class="about-grid">
+        <div class="about-text">
+            <img src="img_capa.jpeg" alt="Ilustração sobre o jogo" class="about-image">
+            <p>
+                Aprimore suas habilidades matemáticas com quizzes interativos e desafiadores! 
+                Explore conteúdos como gráficos, funções, operações básicas e geometria de maneira divertida e educativa. 
+                Desenvolvido por estudantes do curso técnico, esse quiz transforma o aprendizado em uma experiência envolvente e acessível.
+            </p>
+        </div>
+
+        <div class="about-features">
+            <div class="feature">
+                <h3>Desafios Interativos</h3>
+                <p>Resolva problemas com feedback instantâneo</p>
+            </div>
+            <div class="feature">
+                <h3>Progressão Adaptativa</h3>
+                <p>Desafios que se ajustam ao seu nível</p>
+            </div>
+            <div class="feature">
+                <h3>Estatísticas Detalhadas</h3>
+                <p>Acompanhe seu progresso em tempo real</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenges Section -->
+    <section id="challenges" class="challenges">
+        <div class="container">
+            <h2 class="section-title">Desafios Matemáticos</h2>
+            <div class="challenges-grid">
+                <div class="challenge-card">
+                    <div class="challenge-icon">🔢</div>
+                    <h3>Álgebra</h3>
+                    <p>Equações lineares e quadráticas</p>
+                    <button class="challenge-btn" onclick="openAlgebraChallenge()">Resolver</button>
+                </div>
+                <div class="challenge-card">
+                    <div class="challenge-icon">📐</div>
+                    <h3>Geometria</h3>
+                    <p>Áreas, perímetros e ângulos</p>
+                    <button class="challenge-btn" onclick="openGeometryChallenge()">Resolver</button>
+                </div>
+                <div class="challenge-card">
+                    <div class="challenge-icon">📊</div>
+                    <h3>Cálculo</h3>
+                    <p>Limites e derivadas</p>
+                    <button class="challenge-btn" onclick="openCalculusChallenge()">Resolver</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="container">
+            <h2 class="section-title">Nossa Equipe</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="img_bruna.jpeg" alt="Foto de Bruna Viana - integrante da equipe">
+                    <h3>Bruna Viana</h3>
+                    <p>Organizada e Comunicativa</p>
+                    <p> Bruna garante que cada etapa do projeto seja bem estruturada e que todos estejam alinhados. Sua habilidade de coordenação facilita o trabalho em equipe.</p>
+                </div>
+                <div class="team-member">
+                    <img src="img_malu.jpeg" alt="Foto de Maria Luiza - integrante da equipe">
+                    <h3>Maria Luiza</h3>
+                    <p>Criativa e Estratégica</p>
+                    <p> Maria Luiza contribui com ideias originais e soluções inteligentes. Ela consegue enxergar oportunidades e transformar conceitos em planos bem definidos.</p>
+                </div>
+                <div class="team-member">
+                    <img src="img_felipe.jpeg" alt="Foto de Felipe Fernandes - integrante da equipe">
+                    <h3>Felipe Fernandes</h3>
+                    <p>Inovador e Analítico</p>
+                    <p> Felipe traz uma visão crítica e detalhada para o grupo. Ele busca sempre melhorar os processos e explorar novas formas de alcançar os objetivos.</p>
+                </div>
+                <div class="team-member">
+                    <img src="img_kaua.jpeg" alt="Foto de Kauã Francisco - integrante da equipe">
+                    <h3>Kauã Francisco</h3>
+                    <p>Técnico e Dedicado</p>
+                    <p>Kauã é responsável por transformar ideias em prática. Sua atenção aos detalhes e comprometimento garantem a qualidade e eficiência das entregas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Calculando Desafios</h3>
+                    <p>Transformando números em diversão</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#challenges">Desafios</a></li>
+                        <li><a href="#team">Equipe</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>Email: contato@calculandodesafios.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Calculando Desafios. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="challengeModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="challengeTitle"></h2>
+            <p id="challengeQuestion"></p>
+            <input type="text" id="userAnswer" placeholder="Digite sua resposta">
+            <button onclick="checkAnswer()">Enviar</button>
+            <p id="feedback"></p>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+    <script>
+  window.addEventListener("scroll", function() {
+    let scrollY = window.scrollY * 0.2; // controla a velocidade
+    document.querySelector(".hero img").style.setProperty("--scroll", scrollY + "px");
+  });
+</script>
+
+</body>
+</html>
